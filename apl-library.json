@@ -1,20 +1,20 @@
 {
-  "name": "xarray_dataclass",
-  "package": "xarray-dataclass",
-  "version": "1.0.0",
-  "title": "مكتبة xarray_dataclass — مكتبة xarray_dataclass للغة APL للغة APL",
-  "description": "مكتبة xarray_dataclass للغة APL. كلمات عربية للغة APL تلف حزمة xarray_dataclass.",
-  "entry": "xarray_dataclass_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xarray-dataclass"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xarray_dataclass"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xarray_dataclass"
+ "name": "xarray_dataclass",
+ "package": "xarray-dataclass",
+ "version": "1.0.0",
+ "title": "مكتبة xarray_dataclass للغة APL",
+ "description": "مكتبة xarray_dataclass للغة APL. كلمات عربية للغة APL تلف حزمة xarray_dataclass.",
+ "entry": "xarray_dataclass_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xarray-dataclass"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xarray_dataclass"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xarray_dataclass"
 }
